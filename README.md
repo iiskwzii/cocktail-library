@@ -1,4 +1,3 @@
-<img width="1280" height="1000" alt="screenshot" src="https://github.com/user-attachments/assets/2fb56c51-02c5-4142-89c3-aa67d499aa4b" />
 # Classic Cocktail Library
 
 ![Screenshot](screenshot.png)
